@@ -1,7 +1,7 @@
 import numpy as np
 from models.base_model import BaseModel
 
-class LogisticRegressionModel(BaseModel):
+class LogisticRegression(BaseModel):
     def __init__(self):
         pass 
 
