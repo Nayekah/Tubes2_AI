@@ -1,6 +1,6 @@
 import numpy as np
 from collections import Counter
-from models.base_model import BaseModel
+from .base_model import BaseModel
 
 class Node:
     def __init__(self, attribute=None, label=None, is_leaf=False):
